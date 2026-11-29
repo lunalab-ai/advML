@@ -292,6 +292,23 @@ sessions:
   - Projection slides (PDF) https://raw.githubusercontent.com/lunalab-ai/advML/2026-fall-w13/course/handouts/w13-diffusion-slides.pdf
   - The notebook generates its own data. Use a CPU runtime and run all cells from
     top to bottom.
+- id: w14a
+  date: '2026-12-01'
+  title: From Noise Prediction to Sampling — DDPM and DDIM
+  pages:
+  - course/notion/w14a/w14a-diffusion-sampling.md
+  labs:
+  - notebooks/student/w14a-diffusion-sampling.ipynb
+  runtime: python
+  assignment:
+    requested: false
+  duration_minutes: 60
+  colab_url: https://colab.research.google.com/github/lunalab-ai/advML/blob/2026-fall-w14a/notebooks/student/w14a-diffusion-sampling.ipynb
+  announcement_guidance:
+  - Tuesday, December 1, 13:00–14:00 (Asia/Seoul).
+  - Select a CPU runtime. The notebook generates the data and trains one shared model.
+  - Compare the two budgets at fixed eta, then compare stochasticity at fixed budget.
+  - The activities are formative. There is no new graded submission.
 show_supplements: false
 hero: course/notion/w01b/assets/00_class_banner.png
 math: true

@@ -423,3 +423,17 @@ https://colab.research.google.com/github/lunalab-ai/advML/blob/2026-fall-w12/not
 https://arxiv.org/html/2006.11239#S3
 
 https://probml.github.io/pml-book/book2.html
+
+## From Noise Prediction to Sampling — DDPM and DDIM
+
+[Lecture source](../course/notion/w14a/w14a-diffusion-sampling.md)
+
+https://arxiv.org/html/2006.11239#S3
+
+https://arxiv.org/html/2010.02502
+
+https://arxiv.org/html/2010.02502#S4
+
+https://probml.github.io/pml-book/book2.html
+
+https://proceedings.mlr.press/v139/nichol21a.html
